@@ -162,7 +162,7 @@ const TALKS: { name: string; href: string; tag: string }[] = [
 
 const AWARDS: { year: string; name: string; by: string }[] = [
   { year: '2026', name: 'First place, Morgan TechFest', by: 'Morgan State University' },
-  { year: '2025', name: 'First place, Python track', by: 'JPMorgan Chase Data for Good' },
+  { year: '2025', name: 'First place, Data for Good Hackathon', by: 'JPMorgan Chase' },
   { year: '2025', name: 'Second place, Startup Hackathon', by: 'OpenAI' },
   { year: '2025', name: 'Third place, AI track', by: 'BisonBytes, Howard University' },
   { year: '2024', name: 'First place, AI track', by: 'Google Hackathon' },

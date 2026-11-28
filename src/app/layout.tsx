@@ -167,7 +167,7 @@ export default function RootLayout({
               ],
               award: [
                 'First place, Morgan TechFest 2026',
-                'First place, Python track, JPMorgan Chase Data for Good 2025',
+                'First place, JPMorgan Chase Data for Good Hackathon 2025',
                 'Second place, OpenAI Startup Hackathon 2025',
                 'Third place, AI track, BisonBytes, Howard University 2025',
                 'First place, AI track, Google Hackathon 2024',
