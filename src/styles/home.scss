@@ -1,4 +1,4 @@
-// Created by Clinton Imaro on 27th November 2026.
+// Clinton Imaro was here on 29th November 2026.
 :root {
   --background: #ffffff;
 }
@@ -47,7 +47,7 @@ body {
     margin-bottom: 50px;
 
     @media (max-width: 640px) {
-      margin-bottom: 40px;
+      margin-bottom: 34px;
     }
 
     &:last-of-type {
@@ -263,6 +263,11 @@ body {
     color: var(--text);
     font-size: 1.18rem;
     line-height: 1.45;
+
+    @media (max-width: 640px) {
+      font-size: 1.07rem;
+      line-height: 1.5;
+    }
   }
 }
 
@@ -270,6 +275,10 @@ body {
   background: #f5f5f5;
   border-radius: 6px;
   padding: 18px 20px;
+
+  @media (max-width: 640px) {
+    padding: 16px;
+  }
 
   .now-label {
     font-size: 0.87rem;
