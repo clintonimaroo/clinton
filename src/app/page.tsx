@@ -56,18 +56,6 @@ const WORK: Role[] = [
     ),
   },
   {
-    title: 'ML Engineer',
-    org: 'GradeWiz (YC W25)',
-    href: 'https://gradewiz.ai/',
-    body: (
-      <>
-        ai grading platform for college professors, backed by <span className="em">Y Combinator</span>. worked on the grading
-        system end to end, from rubrics to final scores, and the tools instructors use to review it, used by educators at
-        cornell, ithaca college and occidental.
-      </>
-    ),
-  },
-  {
     years: '2025',
     title: 'Co-founder',
     org: 'Fathom',
@@ -80,6 +68,18 @@ const WORK: Role[] = [
           openai startup
         </Ext>
         . led product and engineering as ceo.
+      </>
+    ),
+  },
+  {
+    title: 'ML Engineer',
+    org: 'GradeWiz (YC W25)',
+    href: 'https://gradewiz.ai/',
+    body: (
+      <>
+        ai grading platform for college professors, backed by <span className="em">Y Combinator</span>. worked on the grading
+        system end to end, from rubrics to final scores, and the tools instructors use to review it, used by educators at
+        cornell, ithaca college and occidental.
       </>
     ),
   },
