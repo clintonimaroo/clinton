@@ -61,8 +61,9 @@ const WORK: Role[] = [
     href: 'https://gradewiz.ai/',
     body: (
       <>
-        ai grading platform for college professors, backed by <span className="em">Y Combinator</span>. worked on the models
-        behind automated grading, used by educators at cornell, ithaca college and occidental.
+        ai grading platform for college professors, backed by <span className="em">Y Combinator</span>. worked on the grading
+        system end to end, from rubrics to final scores, and the tools instructors use to review it, used by educators at
+        cornell, ithaca college and occidental.
       </>
     ),
   },
