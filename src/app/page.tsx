@@ -62,9 +62,8 @@ const WORK: Role[] = [
     href: 'https://gradewiz.ai/',
     body: (
       <>
-        ai grading for college professors, backed by <span className="em">Y Combinator</span>. worked on batch grading,
-        rubric generation and grade calculation, plus the side-by-side pdf view instructors use to check solutions,
-        shipped in gradewiz 2.0.
+        ai grading for college professors, backed by <span className="em">Y Combinator</span>. worked on the grading
+        engine, from rubrics to final grades, and the tools instructors use to review its work.
       </>
     ),
   },
