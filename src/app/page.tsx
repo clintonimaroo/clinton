@@ -62,9 +62,8 @@ const WORK: Role[] = [
     href: 'https://gradewiz.ai/',
     body: (
       <>
-        ai grading for college professors, backed by <span className="em">Y Combinator</span>. worked across the grading
-        pipeline, from how answers get assessed to how scores come out at scale. also worked on the review side, giving
-        instructors a way to check and trust the model&apos;s work before grades reach students.
+        ai grading platform for college professors, backed by <span className="em">Y Combinator</span>. built ml for the
+        grading pipeline and the review tools instructors use to check its work.
       </>
     ),
   },
