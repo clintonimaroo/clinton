@@ -15,7 +15,7 @@ function Ext({ href, children, className }: { href: string; children: React.Reac
 
 type Item = { name: string; href?: string; tag?: string; body: React.ReactNode; links?: { label: string; href: string }[] }
 
-type Role = { years: string; title: string; org: string; href?: string; tag?: string; body: React.ReactNode; items?: Item[] }
+type Role = { years?: string; title: string; org: string; href?: string; tag?: string; body: React.ReactNode; items?: Item[] }
 
 const WORK: Role[] = [
   {
@@ -56,9 +56,8 @@ const WORK: Role[] = [
     ),
   },
   {
-    years: '2025',
     title: 'ML Engineer',
-    org: 'GradeWiz',
+    org: 'GradeWiz (YC W25)',
     href: 'https://gradewiz.ai/',
     body: (
       <>
@@ -271,8 +270,8 @@ export default function Home() {
         <h2>Work</h2>
         <ShowMore className="roles" visible={3}>
           {WORK.map((role) => (
-            <div className="role" key={role.org + role.years}>
-              <p className="years">{role.years}</p>
+            <div className="role" key={role.org}>
+              {role.years && <p className="years">{role.years}</p>}
               <h3>
                 {role.title} ·{' '}
                 {role.href ? <Ext href={role.href}>{role.org}</Ext> : role.org}
