@@ -74,7 +74,7 @@ const WORK: Role[] = [
   {
     title: 'ML Engineer',
     org: 'GradeWiz (YC W25)',
-    href: 'https://www.ycombinator.com/companies/gradewiz',
+    href: 'https://www.ycombinator.com/launches/Mry-gradewiz-ai-teaching-assistant',
     body: (
       <>
         ai grading platform for college professors, backed by <span className="em">Y Combinator</span>. worked on the grading
