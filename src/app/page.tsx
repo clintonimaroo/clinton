@@ -63,7 +63,9 @@ const WORK: Role[] = [
     body: (
       <>
         ai grading for college professors, backed by <span className="em">Y Combinator</span>. worked on the grading
-        engine, from rubrics to final grades, and the tools instructors use to review its work.
+        engine as it moved to gradewiz 2.0: generating rubrics, grading a whole class&apos;s submissions in one batch and
+        calculating final scores. also worked on the side-by-side review that puts each answer next to its solution, so
+        instructors can check the model&apos;s work before grades go out.
       </>
     ),
   },
