@@ -45,7 +45,7 @@ const WORK: Role[] = [
   },
   {
     years: '2025 to now',
-    title: 'Robotics Researcher',
+    title: 'ML & Robotics Researcher',
     org: 'Morgan State, CEAMLS',
     href: 'https://www.morgan.edu/',
     body: (
