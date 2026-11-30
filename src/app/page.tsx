@@ -57,6 +57,18 @@ const WORK: Role[] = [
   },
   {
     years: '2025',
+    title: 'ML Engineer',
+    org: 'GradeWiz',
+    href: 'https://gradewiz.ai/',
+    body: (
+      <>
+        ai grading for college professors, backed by <span className="em">Y Combinator</span>. worked on the models
+        behind automated grading, used by educators at cornell, ithaca college and occidental.
+      </>
+    ),
+  },
+  {
+    years: '2025',
     title: 'Co-founder',
     org: 'Fathom',
     href: 'https://www.heyfathom.com/',
