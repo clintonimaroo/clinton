@@ -3,7 +3,7 @@
 
 import { useEffect, useState } from 'react'
 
-const LAYERS = [1, 2, 4, 8, 16]
+const LAYERS = [0.5, 1, 2, 4, 8]
 
 export default function BottomBlur() {
   const [atEnd, setAtEnd] = useState(false)

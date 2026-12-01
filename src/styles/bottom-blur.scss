@@ -25,7 +25,7 @@
   &::after {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom, transparent, var(--background) 92%);
+    background: linear-gradient(to bottom, transparent 30%, color-mix(in srgb, var(--background) 55%, transparent));
     content: '';
   }
 }
