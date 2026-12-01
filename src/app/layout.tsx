@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
 import Footer from '@/components/Footer'
+import BottomBlur from '@/components/BottomBlur'
 import '../styles/globals.scss'
 import '../styles/home.scss'
+import '../styles/bottom-blur.scss'
 
 const dmMono = localFont({
   src: [
@@ -234,6 +236,7 @@ export default function RootLayout({
       <body>
         {children}
         <Footer />
+        <BottomBlur />
       </body>
     </html>
   )
