@@ -5,7 +5,7 @@
   bottom: 0;
   left: 0;
   z-index: 40;
-  height: 140px;
+  height: 72px;
   pointer-events: none;
   transition: opacity 240ms ease;
 
@@ -21,17 +21,10 @@
     -webkit-mask-image: linear-gradient(to bottom, transparent var(--from), #000 var(--to));
     mask-image: linear-gradient(to bottom, transparent var(--from), #000 var(--to));
   }
-
-  &::after {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom, transparent 30%, color-mix(in srgb, var(--background) 55%, transparent));
-    content: '';
-  }
 }
 
 @media (max-width: 640px) {
   .bottom-blur {
-    height: 100px;
+    height: 56px;
   }
 }

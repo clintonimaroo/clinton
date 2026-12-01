@@ -3,7 +3,7 @@
 
 import { useEffect, useState } from 'react'
 
-const LAYERS = [0.5, 1, 2, 4, 8]
+const LAYERS = [0.5, 1, 2]
 
 export default function BottomBlur() {
   const [atEnd, setAtEnd] = useState(false)
@@ -31,7 +31,7 @@ export default function BottomBlur() {
   return (
     <div className="bottom-blur" data-hidden={atEnd || undefined} aria-hidden="true">
       {LAYERS.map((radius, index) => (
-        <span key={radius} style={{ '--blur': `${radius}px`, '--from': `${index * 16}%`, '--to': `${index * 16 + 40}%` } as React.CSSProperties} />
+        <span key={radius} style={{ '--blur': `${radius}px`, '--from': `${index * 25}%`, '--to': `${index * 25 + 50}%` } as React.CSSProperties} />
       ))}
     </div>
   )
