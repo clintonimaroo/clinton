@@ -1,3 +1,4 @@
+// Clinton Imaro was here on 7th December 2026.
 // import { Caveat } from 'next/font/google'
 import ShowMore from '@/components/ShowMore'
 
@@ -354,8 +355,9 @@ export default function Home() {
       <section>
         <h2>Off screen</h2>
         <p>
-          travelling, tennis, and collecting those moments. my memories keep getting warped by new perspectives. if you
-          want to talk about ai, community or building things that last, my inbox is open:{' '}
+          travelling, tennis, and collecting those moments. one thing i&apos;ll do in my free time is educate myself on
+          random stuff. i believe speed and quality aren&apos;t at odds, and that fancy problems are bs. the giants mostly started with
+          problems that looked too small to matter. if you think the same, let&apos;s grab a coffee ☕️{' '}
           <a href={`mailto:${EMAIL}`} className="em">
             {EMAIL}
           </a>
