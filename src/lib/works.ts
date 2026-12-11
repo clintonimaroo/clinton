@@ -187,7 +187,7 @@ export const WORKS: WorkCard[] = [
     art: [{ src: '/images/work/uav-drone.webp', left: 0, top: 0, width: 450, height: 285 }],
     block: {
       description:
-        'Pairs a CNN hazard classifier with a PPO agent so a UAV can spot fire and flooding and route around them on its own. Published two papers at ITC 2026.',
+        'Pairs a CNN hazard classifier with a PPO agent so a UAV can spot fire and flooding and route around them on its own. Two papers accepted at ITC 2026.',
       link: 'View on GitHub',
       href: 'https://github.com/clintonimaroo/uav-research',
       locked: 'Read Paper',
