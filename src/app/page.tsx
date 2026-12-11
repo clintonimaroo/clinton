@@ -1,4 +1,4 @@
-// Clinton Imaro was here on 9th December 2026.
+// Clinton Imaro was here on 11th December 2026.
 // import { Caveat } from 'next/font/google'
 import ShowMore from '@/components/ShowMore'
 
@@ -52,7 +52,7 @@ const WORK: Role[] = [
     body: (
       <>
         autonomous drones for disaster response: perception and planning that let a uav spot fire and flooding and route
-        around it on its own. two papers accepted at <span className="em">ITC 2026</span>.
+        around it on its own. published two papers at <span className="em">ITC 2026</span>.
       </>
     ),
   },
@@ -258,10 +258,11 @@ export default function Home() {
           can find their own way through fire and flooding.
         </p>
         <p>
-          based in the united states. i started shipping as a teenager in nigeria, founded{' '}
-          <span className="em">Code Space</span> at 16 and grew it to 5,000+ young builders across africa, co-founded{' '}
+          based in the united states. i started shipping as a teenager in nigeria and founded{' '}
+          <span className="em">Code Space</span> at 16. now in my mid 20s, i&apos;ve grown it to 5,000+ young builders
+          across africa, co-founded{' '}
           <span className="em">Fathom</span>, and worked on ml at <span className="em">Apple</span> and cloud at{' '}
-          <span className="em">Microsoft</span>. mostly in python, pytorch and typescript. two papers accepted at{' '}
+          <span className="em">Microsoft</span>. mostly in python, pytorch and typescript. published two papers at{' '}
           <span className="em">ITC 2026</span>. not everything i&apos;ve built worked, and that part taught me the most.
         </p>
       </section>
