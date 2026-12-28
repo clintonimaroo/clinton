@@ -52,7 +52,7 @@ const WORK: Role[] = [
     body: (
       <>
         autonomous drones for disaster response: perception and planning that let a uav spot fire and flooding and route
-        around it on its own. two papers accepted at <span className="em">ITC 2026</span>.
+        around it on its own. two papers published at <span className="em">ITC 2026</span>.
       </>
     ),
   },
@@ -261,7 +261,7 @@ export default function Home() {
           based in the united states. i started shipping as a teenager in nigeria, founded{' '}
           <span className="em">Code Space</span> at 16 and grew it to 5,000+ young builders across africa, co-founded{' '}
           <span className="em">Fathom</span>, and worked on ml at <span className="em">Apple</span> and cloud at{' '}
-          <span className="em">Microsoft</span>. mostly in python, pytorch and typescript. two papers accepted at{' '}
+          <span className="em">Microsoft</span>. mostly in python, pytorch and typescript. two papers published at{' '}
           <span className="em">ITC 2026</span>. not everything i&apos;ve built worked, and that part taught me the most.
         </p>
       </section>
@@ -316,14 +316,15 @@ export default function Home() {
         <h2>Publications</h2>
         <ul className="list">
           <li>
-            <span className="em">Disaster-Aware UAV Path Planning with Vision-Integrated Proximal Policy Optimization</span>.
-            itc 2026.
+            <Ext href="https://hdl.handle.net/10150/681619" className="em">
+              Disaster-Aware UAV Path Planning with Vision-Integrated Proximal Policy Optimization
+            </Ext>
+            . itc 2026.
           </li>
           <li>
-            <span className="em">
-              Performance Evaluation of Monocular and Stereo Vision for Autonomous UAV Collision Avoidance in Disaster
-              Response Environments
-            </span>
+            <Ext href="https://hdl.handle.net/10150/681618" className="em">
+              Performance Evaluation of Risk-Map PPO with Safety Shield for Monocular and Stereo UAV Collision Avoidance
+            </Ext>
             . itc 2026.
           </li>
         </ul>
