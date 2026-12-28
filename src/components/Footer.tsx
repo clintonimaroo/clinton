@@ -6,7 +6,7 @@ type SocialLink = {
   icon: ReactNode
 }
 
-const SCHOLAR_URL = ''
+const SCHOLAR_URL = 'https://scholar.google.com/citations?user=gcivaXIAAAAJ'
 
 const LINKS: SocialLink[] = [
   {
