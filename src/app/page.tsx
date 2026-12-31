@@ -1,4 +1,4 @@
-// Clinton Imaro was here on 9th December 2026.
+// Clinton Imaro was here on 30th December 2026.
 // import { Caveat } from 'next/font/google'
 import ShowMore from '@/components/ShowMore'
 
@@ -108,7 +108,7 @@ const WORK: Role[] = [
     years: '2022 to 2023',
     title: 'Co-founder',
     org: 'Bimepay',
-    body: 'a blockchain payment gateway for young people across africa, built to make sending and receiving money simple. processed over ₦5,000,000 in total volume.',
+    body: 'a blockchain payment gateway for young people across africa, built to make sending and receiving money simple. processed over $5,000,000 in total volume.',
   },
   {
     years: 'earlier',
